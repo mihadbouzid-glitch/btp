@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Docker
+.docker/
+
+# Storage data
+storage/mongodb/
+storage/meilisearch/
+storage/librechat/
+storage/course_outputs/
+storage/raw_data/
+
+# Qdrant data
+qdrant/qdrant_data/
+
+# Elasticsearch backups (keep structure, ignore data)
+elasticsearch/backups/index-*
+!elasticsearch/backups/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Environment variables
+.env
+.env.local
+
+# Temporary files
+*.tmp
+*.temp
